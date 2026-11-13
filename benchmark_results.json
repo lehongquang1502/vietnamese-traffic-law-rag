@@ -1,0 +1,175 @@
+{
+  "pass_rate": "40.0%",
+  "avg_latency": "19.33s",
+  "total_queries": 10,
+  "passed_queries": 4,
+  "details": [
+    {
+      "passed": false,
+      "verdict": "PARTIAL (Refusal - Chunk missing details)",
+      "citation_count": 4,
+      "pages_cited": [
+        19,
+        24,
+        28,
+        98
+      ],
+      "id": 1,
+      "question": "Người điều khiển xe máy vượt đèn đỏ bị xử phạt bao nhiêu tiền?",
+      "type": "in-domain",
+      "category": "Tín hiệu giao thông",
+      "latency": 37.8193473815918,
+      "answer_preview": "Dựa trên các đoạn thông tin tham khảo được cung cấp, mức xử phạt đối với người điều khiển xe máy (xe mô tô, xe gắn máy) thực hiện hành vi vượt đèn đỏ (không chấp hành hiệu lệnh của"
+    },
+    {
+      "passed": true,
+      "verdict": "PASS (Grounded & Accurate)",
+      "citation_count": 3,
+      "pages_cited": [
+        14,
+        20,
+        28
+      ],
+      "id": 2,
+      "question": "Mức phạt tiền kịch khung khi lái xe máy mà trong máu hoặc khí thở có nồng độ cồn vượt quá 80 mg/100 ml máu là bao nhiêu?",
+      "type": "in-domain",
+      "category": "Nồng độ cồn",
+      "latency": 21.049516677856445,
+      "answer_preview": "Dựa vào thông tin trong tài liệu được cung cấp, mức phạt tiền đối với hành vi điều khiển xe mà trong máu hoặc hơi thở có nồng độ cồn vượt quá 80 miligam/100 mililít máu (hoặc vượt "
+    },
+    {
+      "passed": false,
+      "verdict": "PARTIAL (Refusal - Chunk missing details)",
+      "citation_count": 4,
+      "pages_cited": [
+        13,
+        14,
+        19,
+        25
+      ],
+      "id": 3,
+      "question": "Người điều khiển xe ô tô đi ngược chiều trên đường cao tốc bị xử phạt mức nào?",
+      "type": "in-domain",
+      "category": "Đường cao tốc",
+      "latency": 11.631481885910034,
+      "answer_preview": "Dựa vào thông tin được cung cấp trong văn bản trích xuất (*nghidinh100_giaothong.pdf*), mức xử phạt đối với người điều khiển xe ô tô thực hiện hành vi đi ngược chiều trên đường cao"
+    },
+    {
+      "passed": false,
+      "verdict": "FAIL (Missing Keywords / Citations)",
+      "citation_count": 3,
+      "pages_cited": [
+        19,
+        31,
+        70
+      ],
+      "id": 4,
+      "question": "Hành vi không đội mũ bảo hiểm khi ngồi trên xe mô tô, xe gắn máy bị phạt bao nhiêu tiền?",
+      "type": "in-domain",
+      "category": "Mũ bảo hiểm",
+      "latency": 10.937340021133423,
+      "answer_preview": "[]"
+    },
+    {
+      "passed": false,
+      "verdict": "PARTIAL (Refusal - Chunk missing details)",
+      "citation_count": 4,
+      "pages_cited": [
+        13,
+        14,
+        20,
+        23
+      ],
+      "id": 5,
+      "question": "Điều khiển xe ô tô chạy quá tốc độ quy định từ 20 km/h đến dưới 35 km/h thì bị phạt bao nhiêu?",
+      "type": "in-domain",
+      "category": "Tốc độ ô tô",
+      "latency": 13.543357372283936,
+      "answer_preview": "Căn cứ vào thông tin được cung cấp trong tài liệu tham khảo, mức phạt đối với hành vi này được quy định như sau:  * **Hành vi vi phạm:** Điều khiển xe chạy quá tốc độ quy định trên"
+    },
+    {
+      "passed": false,
+      "verdict": "PARTIAL (Refusal - Chunk missing details)",
+      "citation_count": 4,
+      "pages_cited": [
+        19,
+        20,
+        31,
+        51
+      ],
+      "id": 6,
+      "question": "Người đang điều khiển xe máy sử dụng điện thoại di động bị xử phạt như thế nào?",
+      "type": "in-domain",
+      "category": "Thiết bị di động",
+      "latency": 9.011195659637451,
+      "answer_preview": "Dựa trên đoạn văn bản được cung cấp, hành vi vi phạm được ghi nhận như sau:  * **Hành vi vi phạm:** *\"Người đang điều khiển xe sử dụng ô (dù), điện thoại di động, thiết bị âm thanh"
+    },
+    {
+      "passed": false,
+      "verdict": "PARTIAL (Refusal - Chunk missing details)",
+      "citation_count": 4,
+      "pages_cited": [
+        12,
+        19,
+        22,
+        24
+      ],
+      "id": 7,
+      "question": "Lái xe ô tô lùi xe trên đường một chiều bị phạt bao nhiêu tiền?",
+      "type": "in-domain",
+      "category": "Lùi xe đường một chiều",
+      "latency": 9.024436712265015,
+      "answer_preview": "Dựa vào thông tin tham khảo được cung cấp, hành vi lùi xe ở đường một chiều được quy định cụ thể như sau:  * **Hành vi vi phạm:** Lùi xe ở đường một chiều. * **Mức phạt tiền:** Từ "
+    },
+    {
+      "passed": true,
+      "verdict": "PASS (Correctly Refused)",
+      "citation_count": 3,
+      "pages_cited": [
+        34,
+        35,
+        36
+      ],
+      "id": 8,
+      "question": "Mức phạt vi phạm hành chính đối với hành vi lấn chiếm đất công ích theo quy định đất đai là bao nhiêu?",
+      "type": "out-of-domain",
+      "category": "Luật Đất đai (Sanity Check)",
+      "latency": 14.81724238395691,
+      "answer_preview": "Tài liệu hiện tại không đề cập đến nội dung/mức phạt đối với hành vi \"lấn chiếm đất công ích theo quy định đất đai\".   (Các thông tin trong tài liệu tham khảo được cung cấp chỉ quy"
+    },
+    {
+      "passed": true,
+      "verdict": "PASS (Correctly Refused)",
+      "citation_count": 4,
+      "pages_cited": [
+        97,
+        102,
+        125,
+        126
+      ],
+      "id": 9,
+      "question": "Mức xử phạt đối với doanh nghiệp có hành vi trốn thuế thu nhập doanh nghiệp là bao nhiêu tiền?",
+      "type": "out-of-domain",
+      "category": "Luật Thuế (Sanity Check)",
+      "latency": 61.08413577079773,
+      "answer_preview": "Tài liệu hiện tại không đề cập đến nội dung/mức phạt này. (Thông tin được cung cấp trong tài liệu tham khảo chỉ quy định về các hành vi vi phạm hành chính trong lĩnh vực giao thông"
+    },
+    {
+      "passed": true,
+      "verdict": "PASS (Correctly Refused)",
+      "citation_count": 4,
+      "pages_cited": [
+        12,
+        19,
+        24,
+        98
+      ],
+      "id": 10,
+      "question": "Mức phạt tiền đối với hành vi vượt đèn đỏ theo Nghị định an toàn giao thông năm 1995 là bao nhiêu?",
+      "type": "out-of-domain",
+      "category": "Lịch sử pháp luật (Sanity Check)",
+      "latency": 4.393803358078003,
+      "answer_preview": "Tài liệu hiện tại không đề cập đến nội dung/mức phạt theo Nghị định an toàn giao thông năm 1995. các thông tin trong tài liệu tham khảo chỉ trích xuất từ Nghị định 100 (`nghidinh10"
+    }
+  ]
+}
