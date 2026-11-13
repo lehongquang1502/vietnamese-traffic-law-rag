@@ -166,12 +166,6 @@ The system was evaluated against a rigorous 10-query benchmark suite combining 7
 2. **Chunk Boundary Severing:** In legal documents, the violation description (Clause 4) is frequently separated from the penalty enforcement rules (Clause 11) across multiple pages. Fixed-size chunking risks severing these related clauses.
 3. **Absence of Re-Ranking:** Traditional top-$k$ retrieval relies strictly on vector distance without re-evaluating whether the most legally specific clause is ranked first.
 
-### Roadmap for Advanced RAG Enhancements
-- [ ] **Hybrid Search (BM25 + Dense Vectors):** Blend lexical keyword search (BM25) with semantic embeddings to handle both legal clause codes and natural language queries.
-- [ ] **Parent Document Retriever:** Retrieve granular sub-chunks for accurate vector matching, but inject the full parent legal Article into the LLM context.
-- [ ] **Cross-Encoder Re-Ranking:** Implement a lightweight re-ranker (e.g., `bge-reranker-base`) to score the top-15 retrieved passages down to the top-4 before prompt construction.
-- [ ] **Self-RAG / Corrective RAG (CRAG):** Implement a critique step allowing the model to evaluate context sufficiency and trigger query re-writing if information is incomplete.
-
 ---
 
 ## 📜 7. License
