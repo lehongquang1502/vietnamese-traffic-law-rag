@@ -26,7 +26,7 @@ def main():
         print("✅ Vectorstore loaded successfully from disk.")
     except Exception as e:
         print(f"❌ Failed to load ChromaDB: {e}")
-        print("👉 Did you run 'python scripts/build_vectorstore.py' first?")
+        print("👉 Did you run 'uv run python scripts/build_vectorstore.py' first?")
         sys.exit(1)
 
     # 2. Test Queries

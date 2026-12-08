@@ -72,7 +72,7 @@ def load_vectorstore(
     if not persist_directory.exists():
         raise FileNotFoundError(
             f"Chroma database not found at '{persist_dir_str}'. "
-            "Please run 'python scripts/build_vectorstore.py' first."
+            "Please run 'uv run python scripts/build_vectorstore.py' first."
         )
 
     embeddings = get_embedding_function()

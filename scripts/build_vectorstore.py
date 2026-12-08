@@ -67,7 +67,7 @@ def main():
         sys.exit(1)
 
     print("=" * 70)
-    print("👉 Next step: Run 'python scripts/test_semantic_search.py' to verify retrieval!")
+    print("👉 Next step: Run 'uv run python scripts/test_semantic_search.py' to verify retrieval!")
     print("=" * 70)
 
 if __name__ == "__main__":

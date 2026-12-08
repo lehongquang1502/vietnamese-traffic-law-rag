@@ -78,7 +78,9 @@ traditional_rag/
 │   └── architecture.svg          # Scalable vector architecture diagram
 ├── app.py                        # Streamlit web chat application (Day 6)
 ├── benchmark_results.json        # Machine-readable evaluation report
-├── requirements.txt              # Production dependency specifications
+├── pyproject.toml                # Project metadata and direct dependencies
+├── uv.lock                       # Locked dependency versions
+├── .python-version               # Default Python version for uv
 ├── .env.example                  # Environment template
 └── README.md
 ```
@@ -88,28 +90,28 @@ traditional_rag/
 ## 🚀 4. Installation & Getting Started
 
 ### Prerequisites
-- **Python:** Version 3.10 or higher.
+- **uv:** Follow the [uv installation guide](https://docs.astral.sh/uv/getting-started/installation/). The project defaults to Python 3.12 via `.python-version`, and uv can download it automatically.
 - **Google Gemini API Key:** Obtainable for free at [Google AI Studio](https://aistudio.google.com/).
 
-### Step 1: Clone Repository & Create Virtual Environment
+### Step 1: Clone Repository
 ```bash
 git clone <repo-url>
 cd traditional_rag
-
-# Recommended: using uv
-uv venv
 ```
 
 ### Step 2: Install Dependencies
+Create `.venv` and install the dependency versions recorded in `uv.lock`:
 ```bash
-uv pip install -r requirements.txt
+uv sync --locked
 ```
 
 ### Step 3: Configure Environment Variables
-Copy the template configuration file:
-```bash
-cp .env.example .env
+If you don't already have a `.env` file, copy the template in PowerShell:
+```powershell
+Copy-Item .env.example .env
 ```
+
+On macOS and Linux, use `cp .env.example .env`.
 Open `.env` and set your Google API key:
 ```env
 GOOGLE_API_KEY=your_gemini_api_key_here
@@ -127,6 +129,10 @@ uv run python scripts/build_vectorstore.py
 uv run streamlit run app.py
 ```
 Open your browser and navigate to: **`http://localhost:8501`**
+
+### Managing Dependencies
+
+Use `uv add <package>` to add a dependency and `uv remove <package>` to remove one. Commit `pyproject.toml` and `uv.lock` together when dependencies change.
 
 ---
 

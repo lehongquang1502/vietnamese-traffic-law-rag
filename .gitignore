@@ -18,3 +18,6 @@ __pycache__/
 
 # Streamlit config / cache
 .streamlit/
+
+# Local development notes
+/daily_progress/
